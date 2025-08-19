@@ -11,16 +11,16 @@
         android:id="@+id/textViewFingerprint"
         android:layout_width="312dp"
         android:layout_height="92dp"
-        android:text="Put finger to access      finger print"
+        android:text="Fingerprint Accesss is Done"
         android:textColor="#000000"
         android:textSize="28sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.161"
+        app:layout_constraintHorizontal_bias="0.494"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.057" />
+        app:layout_constraintVertical_bias="0.064" />
 
     <Button
         android:id="@+id/addFingerprintButton"
